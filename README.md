@@ -11,9 +11,10 @@ python -m pip install -e .
 pytest -q
 ```
 
-See `M666_SPEC.md` for the standard.
+See `M666_SPEC.md` for the standard and `docs/integration-contract.md` for the cross-model interoperability boundary.
 
-Change trace: CHG-20261124-M36-001 (canonical record in 36OS-database).
+## Documentation quality gate
+Pull requests run `docs-consistency` to verify the M666 standard, interoperability contract, database governance guidance, and local Markdown links. Implementation, schema, and migration changes require a documentation update in the same PR. This check does not infer relation weights or activate graph records.
 
 Change trace: CHG-20261124-M36-001 (canonical record in 36OS-database).
 Governance record revision: 2.

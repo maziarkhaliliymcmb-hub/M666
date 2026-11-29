@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "change_id": "CHG-20261129-025",
+  "date": "2026-11-29",
+  "actor": {
+    "id": "chatgpt",
+    "type": "assistant"
+  },
+  "summary": "Add a repository-specific documentation consistency CI gate for M666.",
+  "rationale": "Keep the symmetric interaction matrix standard, interoperability contract, implementation documentation, and local links consistent with changes to implementation and schemas.",
+  "goal_ids": [
+    "G-011"
+  ],
+  "decision_ids": [
+    "D-013"
+  ],
+  "risk": "low",
+  "approval_status": "owner_authorized_implementation",
+  "touched_files": [
+    ".github/workflows/docs-consistency.yml",
+    "scripts/check_docs_consistency.py",
+    "README.md"
+  ],
+  "verification": [
+    "Dependency-free Python checker; workflow runs on pull requests, pushes to main, and manual dispatch.",
+    "No runtime application code, relation registry data, secrets, permissions, or production settings changed."
+  ],
+  "notes": "Local traceability copy; canonical record is maintained in 36OS-database."
+}
